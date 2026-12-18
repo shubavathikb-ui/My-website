@@ -1,0 +1,6 @@
+{
+  "name": "Malhotri Suupra",
+  "description": "Malhotri Suupra – Fine Dining Restaurant in Lucknow by Mahesh Singania. Experience the taste of something special with Indian specialities, starters, main courses, and Chinese cuisine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
